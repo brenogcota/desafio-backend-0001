@@ -39,4 +39,4 @@ Listar todos os empréstimos em atraso
 - Validações e tratamento de erros adequados
 - Clareza das respostas da API (status HTTP corretos, rotas e uso correto dos métodos get, post, put, delete)
 - A persistência dos dados pode ser feita em memória
-- Usar uma linguagem de programação de sua preferência (python, golang, node)
+- Usar uma linguagem de programação de sua preferência (python, golang, java). Só não pode ser em node
